@@ -6,7 +6,7 @@ export const ROUTE: Record<string, Route<string> | URL> = {
   blogRss: '/blog/rss.xml' as Route<string>,
   neon: 'https://neon.com' as Route<string>,
   databricks: 'https://databricks.com' as Route<string>,
-  github: 'https://github.com/appdotbuild' as Route<string>,
-  agentGithub: 'https://github.com/appdotbuild/agent' as Route<string>,
-  platformGithub: 'https://github.com/appdotbuild/platform' as Route<string>,
+  github: 'https://github.com/neondatabase' as Route<string>,
+  agentGithub: 'https://github.com/neondatabase/appdotbuild-agent' as Route<string>,
+  platformGithub: 'https://github.com/neondatabase/appdotbuild-agent' as Route<string>,
 };
